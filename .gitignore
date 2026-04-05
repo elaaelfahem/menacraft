@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+
+# Environment / Secrets — NEVER commit these
+.env
+*.env
+
+# Temp files from Layer 1 ELA
+temp_ela.jpg
+_tmp_claim_*
+
+# Cloned repos (not needed in main project)
+p1_repo/
+p2_repo/
+p3_repo/
+p3_repo2/
+
+# Models and data
+mobile_sam.pt
+baseline_data/
